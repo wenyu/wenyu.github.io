@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#f8f3ea"/>
-  <g transform="translate(3 -.4) scale(.85)" stroke="#8a4b22" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="30" cy="9" r="4" fill="#8a4b22" stroke="none"/>
-    <path d="M30 12V30" fill="none" stroke-width="4.5"/>
-    <path d="M30 28c-10 0-13 7-9 12 3 3 1.5 5-.5 8-5 7-.5 14 9.5 14s14.5-7 9.5-14c-2-3-3.5-5-.5-8 4-5 1-12-9-12Z" fill="#8a4b22" stroke-width="2"/>
-    <path d="M24.500 51h11" fill="none" stroke="#f8f3ea" stroke-width="2.500"/>
-    <path d="M25 40v6M35 40v6" fill="none" stroke="#f8f3ea" stroke-width="2"/>
-    <path d="M30 63v6" fill="none" stroke-width="3"/>
-    <path d="M52 14l-5 52" fill="none" stroke-width="3"/>
-  </g>
+  <g transform="translate(3.2 -1.5) scale(.9)" stroke="#8a4b22" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m21 7 5 4q4-1 8 0l5-4v12q0 8-9 8t-9-8Z" fill="#8a4b22"/>
+    <path d="M27 27v3C19 27 15 32 18 38Q23 42 18 47C7 54 15 61 30 61S53 54 42 47Q37 42 42 38C45 32 41 27 33 30V27" fill="#8a4b22"/>
+    <path d="M30 35v20M24.5 42v7M35.5 42v7" fill="none" stroke="#f8f3ea" stroke-width="2"/>
+    <path d="M30 61v7" fill="none"/>
+    <path d="m3 24 5 36" fill="none" stroke-width="4"/>
+    <path d="M46 56.5C52.5 53 55.5 48 55 42.5 54.5 38 52.5 36 50 36 47.5 36 46 38.5 47 41.5" fill="none"/>
+    <circle cx="47.3" cy="42.2" r="3.1" fill="#8a4b22" stroke="none"/>
+    <circle cx="60" cy="38.6" r="2.1" fill="#8a4b22" stroke="none"/>
+    <circle cx="60" cy="45.8" r="2.1" fill="#8a4b22" stroke="none"/>
+    </g>
 </svg>
