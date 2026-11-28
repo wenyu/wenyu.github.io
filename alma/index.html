@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#8a4b22" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Alma" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/alma/assets/icon-180.png" />
+    <!-- Dark-mode variant: browsers that honour media on icon links pick it when the device is dark. -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/alma/assets/icon-180-dark.png"
+      media="(prefers-color-scheme: dark)"
+    />
+    <!-- The UI face is the one font every page needs: fetch it with the HTML. -->
+    <link
+      rel="preload"
+      href="/alma/fonts/ArcoSans-VF.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <!-- Accidentals can first appear mid-session (F♯4); fetch their 3.5 KB face up front. -->
+    <link
+      rel="preload"
+      href="/alma/fonts/ArcoMusic-subset.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <meta
+      name="description"
+      content="Alma — a calm space for cello scales, listening, and daily practice. 阿尔玛：大提琴音阶、听音与日常练习。"
+    />
+    <link rel="icon" type="image/svg+xml" href="/alma/alma-mark.svg" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/alma/assets/alma-mark-dark.svg"
+      media="(prefers-color-scheme: dark)"
+    />
+    <title>Alma · Cello practice</title>
+    <!-- Shown inside #root until React's first render replaces it. -->
+    <style>
+      /* Same layer as the app's CSS (src/layers.css); unlayered rules would beat all of it. */
+      @layer legacy {
+        html {
+          background: #f8f3ea;
+        }
+        body {
+          margin: 0;
+        }
+        .alma-launch {
+          min-height: 100vh;
+          min-height: 100dvh;
+          box-sizing: border-box;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 4px;
+          padding: 24px 16px;
+          text-align: center;
+          font-family:
+            -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei',
+            sans-serif;
+          font-size: 15px;
+          line-height: 1.6;
+          color: #2a1c14;
+        }
+        .alma-launch p {
+          margin: 0;
+        }
+        .alma-launch-mark {
+          width: 56px;
+          height: 80px;
+          margin-bottom: 12px;
+          color: #8a4b22;
+        }
+        .alma-launch .alma-launch-name {
+          margin-bottom: 8px;
+          font-family: Georgia, 'Times New Roman', serif;
+          font-size: 40px;
+          letter-spacing: -2px;
+          line-height: 1;
+        }
+        .alma-launch-name span {
+          color: #8a4b22;
+        }
+        .alma-launch-help {
+          display: flex;
+          flex-direction: column;
+          margin-top: 16px;
+          color: #6b5a4c;
+          /* A normal launch replaces this page long before the hint appears. */
+          animation: alma-launch-help 0.3s ease-out 5s both;
+        }
+        .alma-launch-help a {
+          display: inline-block;
+          padding: 10px 6px;
+          color: #8a4b22;
+          text-decoration: underline;
+        }
+        @keyframes alma-launch-help {
+          from {
+            opacity: 0;
+            visibility: hidden;
+          }
+          to {
+            opacity: 1;
+            visibility: visible;
+          }
+        }
+      }
+    </style>
+    <script type="module" crossorigin src="/alma/assets/index-DtpmyoHZ.js"></script>
+    <link rel="modulepreload" crossorigin href="/alma/assets/score-data-B3a6e4qr.js">
+    <link rel="stylesheet" crossorigin href="/alma/assets/index-Cupoic1z.css">
+    <script>if (location.hostname === 'wenyu.github.io' && !navigator.webdriver) {
+  var gtagScript = document.createElement('script');
+  gtagScript.async = true;
+  gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-XMW7PKEK3E';
+  document.head.appendChild(gtagScript);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function gtag() {
+    window.dataLayer.push(arguments);
+  };
+  gtag('js', new Date());
+  gtag('config', 'G-XMW7PKEK3E');
+}</script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="alma-launch" role="status">
+        <svg
+          class="alma-launch-mark"
+          viewBox="10 4 48 68"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.25"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <circle cx="30" cy="9" r="3.2" />
+          <path d="M30 12.5V28" />
+          <path
+            d="M30 28c-10 0-13 7-9 12 3 3 1.5 5-.5 8-5 7-.5 14 9.5 14s14.5-7 9.5-14c-2-3-3.5-5-.5-8 4-5 1-12-9-12Z"
+          />
+          <path d="M25 50h10M30 62v6" />
+          <path d="M52 14l-5 52" />
+        </svg>
+        <p class="alma-launch-name" aria-hidden="true">alma<span>.</span></p>
+        <p lang="en">Opening Alma…</p>
+        <p lang="zh-Hans">正在打开阿尔玛…</p>
+        <div class="alma-launch-help">
+          <p lang="en">Still not open? <a href="/alma/">Reload</a></p>
+          <p lang="zh-Hans">还没打开？<a href="/alma/">重新打开</a></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
